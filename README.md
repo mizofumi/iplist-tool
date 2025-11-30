@@ -30,6 +30,12 @@ cd iplist-tool
 python3 iplist.py
 ```
 
+### USのCIDRリストの出力
+
+```bash
+python3 iplist.py -c US
+```
+
 ### ローカルファイルを使用
 
 ```bash
